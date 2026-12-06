@@ -95,7 +95,7 @@ FajrClub-Web/
 
 Before submitting the FajrClub v1 binary in App Store Connect:
 
-- [ ] **Verify Contact Email:** All pages currently reference the clean placeholder `support@fajrclub.app`. If routing support to a different inbox before domain DNS setup, update `support@fajrclub.app` across `index.html`, `privacy.html`, `terms.html`, and `support.html`.
+- [x] **Verify Contact Email:** Updated all live pages (`index.html`, `privacy.html`, `terms.html`, `support.html`) to route support and privacy inquiries to `fayadhkader@gmail.com` (swap to a custom domain alias later if desired).
 - [ ] **Wire In-App Legal Links (Guideline 3.1.2(c)):** Link the live GitHub Pages URLs for `privacy.html` and `terms.html` directly inside the Superwall paywall footer and App Store Connect metadata.
 - [ ] **Optional Custom Domain:** When ready to bind `fajrclub.app`, add a `CNAME` file to this repository and configure GitHub Pages HTTPS enforcement.
 - [ ] **Post-Launch Media:** Swap in live TestFlight / App Store screenshots and an App Store download badge once the January 2027 build clears review.
