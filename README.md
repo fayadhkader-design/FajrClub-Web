@@ -3,9 +3,9 @@
 **Wake up for Fajr. Lock in for Ramadan.**  
 *A privacy-first, native iOS 26/27 Fajr alarm, zero-tracking local prayer utility, Ramadan Live Activity companion, and 5 AM MSA accountability club — launching January 2027 ahead of Ramadan 2027 (Monday, February 8, 2027).*
 
-[![Live Website](https://img.shields.io/badge/GitHub%20Pages-Live%20Site-E5A952?style=flat-square&logo=github)](https://fayadhkader-design.github.io/fajrclub-web/)
-[![Platform](https://img.shields.io/badge/iOS-26%20%2F%2027%20Native%20SwiftUI-090C12?style=flat-square&logo=apple)](https://fayadhkader-design.github.io/fajrclub-web/)
-[![Privacy](https://img.shields.io/badge/GPS%20Uploads-0%20Bytes%20(On--Device)-34D399?style=flat-square)](https://fayadhkader-design.github.io/fajrclub-web/privacy.html)
+[![Live Website](https://img.shields.io/badge/GitHub%20Pages-Live%20Site-E5A952?style=flat-square&logo=github)](https://fayadhkader-design.github.io/FajrClub-Web/)
+[![Platform](https://img.shields.io/badge/iOS-26%20%2F%2027%20Native%20SwiftUI-090C12?style=flat-square&logo=apple)](https://fayadhkader-design.github.io/FajrClub-Web/)
+[![Privacy](https://img.shields.io/badge/GPS%20Uploads-0%20Bytes%20(On--Device)-34D399?style=flat-square)](https://fayadhkader-design.github.io/FajrClub-Web/privacy.html)
 [![Zero Dependencies](https://img.shields.io/badge/Web%20Stack-Pure%20HTML5%20%2B%20CSS3-151C2A?style=flat-square)](#repository-structure)
 
 > **Source Code Visibility Note:** The commercial native SwiftUI iOS application codebase lives in a **private repository** (`fayadhkader-design/fajrclub`). This public repository serves as the engineering architecture showcase, official marketing landing page, and Apple App Store compliance hub (Privacy Policy, Terms of Use / EULA, and Support & FAQ) deployed via GitHub Pages.
@@ -16,10 +16,10 @@
 
 | Surface | Live URL | Purpose |
 | :--- | :--- | :--- |
-| **Landing Page** | [`https://fayadhkader-design.github.io/fajrclub-web/`](https://fayadhkader-design.github.io/fajrclub-web/) | Product overview, Silent-Mode `AlarmKit` flow, Anti-Pay-to-Pray pledge, and Ramadan 2027 MSA Challenge |
-| **Privacy Policy** | [`https://fayadhkader-design.github.io/fajrclub-web/privacy.html`](https://fayadhkader-design.github.io/fajrclub-web/privacy.html) | App Store Guideline 5.1.1 & 3.1.2(c) compliant local-first privacy disclosures & in-app deletion guide |
-| **Terms of Use (EULA)** | [`https://fayadhkader-design.github.io/fajrclub-web/terms.html`](https://fayadhkader-design.github.io/fajrclub-web/terms.html) | Auto-renewable subscription rules (Weekly/Annual), 7-day free trial billing, Lifetime IAP, & Apple EULA terms |
-| **Support & FAQ** | [`https://fayadhkader-design.github.io/fajrclub-web/support.html`](https://fayadhkader-design.github.io/fajrclub-web/support.html) | `AlarmKit` troubleshooting, calculation methods (ISNA/MWL/Umm al-Qura/Egyptian/Hanafi), billing, & MSA partnerships |
+| **Landing Page** | [`https://fayadhkader-design.github.io/FajrClub-Web/`](https://fayadhkader-design.github.io/FajrClub-Web/) | Product overview, Silent-Mode `AlarmKit` flow, Anti-Pay-to-Pray pledge, and Ramadan 2027 MSA Challenge |
+| **Privacy Policy** | [`https://fayadhkader-design.github.io/FajrClub-Web/privacy.html`](https://fayadhkader-design.github.io/FajrClub-Web/privacy.html) | App Store Guideline 5.1.1 & 3.1.2(c) compliant local-first privacy disclosures & in-app deletion guide |
+| **Terms of Use (EULA)** | [`https://fayadhkader-design.github.io/FajrClub-Web/terms.html`](https://fayadhkader-design.github.io/FajrClub-Web/terms.html) | Auto-renewable subscription rules (Weekly/Annual), 7-day free trial billing, Lifetime IAP, & Apple EULA terms |
+| **Support & FAQ** | [`https://fayadhkader-design.github.io/FajrClub-Web/support.html`](https://fayadhkader-design.github.io/FajrClub-Web/support.html) | `AlarmKit` troubleshooting, calculation methods (ISNA/MWL/Umm al-Qura/Egyptian/Hanafi), billing, & MSA partnerships |
 
 ---
 
@@ -80,7 +80,7 @@ flowchart TB
 ## Repository Structure
 
 ```text
-fajrclub-web/
+FajrClub-Web/
 ├── index.html      # Dark-dawn editorial landing page & interactive-grade iOS 26 preview
 ├── styles.css      # Shared responsive, WCAG AA+ mobile-first stylesheet (zero dependencies)
 ├── privacy.html    # App Store Guideline 5.1.1 & 3.1.2(c) Privacy Policy + data deletion guide
