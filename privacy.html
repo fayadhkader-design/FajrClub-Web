@@ -61,7 +61,7 @@
           <li><a href="#on-device">100% On-Device Data</a></li>
           <li><a href="#optional-sync">Optional MSA Streak Clubs</a></li>
           <li><a href="#subscriptions">Subscriptions &amp; Payments</a></li>
-          <li><a href="#focus-shield">Salah Focus Shield (v1.1)</a></li>
+          <li><a href="#focus-shield">Salah Focus Shield &amp; Camera Privacy</a></li>
           <li><a href="#never-collect">What We Never Collect</a></li>
           <li><a href="#retention-deletion">Data Retention &amp; Deletion</a></li>
           <li><a href="#rights">Your Privacy Rights</a></li>
@@ -79,7 +79,7 @@
           <div class="summary-grid">
             <div class="summary-cell">
               <span class="summary-cell-label">Stays 100% On Your iPhone</span>
-              <p>GPS coordinates, manual city settings, daily prayer calculations, Qibla compass heading, AlarmKit schedules, personal prayer streaks, and v1.1 Focus Shield app selections.</p>
+              <p>GPS coordinates, manual city settings, daily prayer calculations, Qibla compass heading, AlarmKit schedules, personal prayer streaks, optional barcode wake-mission scans, and Focus Shield app selections.</p>
             </div>
             <div class="summary-cell">
               <span class="summary-cell-label summary-cell-label-gold">Minimal Opt-In / Billing Data</span>
@@ -141,16 +141,15 @@
           Optional FajrClub Pro subscriptions (Weekly Ramadan Pass, Annual Pro with 7-day free trial, and Lifetime access) are processed exclusively through <strong>Apple In-App Purchase (StoreKit)</strong>. FajrClub never receives or stores your credit card number, billing address, or Apple ID credentials.
         </p>
         <p>
-          To validate entitlements across reinstalls and support MSA Iftar-fund partner attribution, FajrClub uses two privacy-minimized service providers:
+          To calculate 20% campus Ramadan Iftar-fund donations when you voluntarily apply an MSA or creator partner code (<code>affiliate_code</code>), FajrClub records only the partner code, the purchased product identifier, and a one-way <strong>SHA-256 hash</strong> of the Apple original transaction ID (used strictly to prevent duplicate counting on restores). Zero personal identifiers, names, emails, or GPS coordinates are ever attached to subscription records.
         </p>
-        <ul>
-          <li><strong>RevenueCat:</strong> Receives an anonymous App User ID, Apple receipt/entitlement status, and—only if you voluntarily type one during onboarding or checkout—an optional MSA or creator referral code (<code>affiliate_code</code>) used to apply promotional offers and calculate 20% campus Iftar-fund donations.</li>
-          <li><strong>Superwall:</strong> Used solely to display native subscription screens inside FajrClub based on anonymous entitlement state. Superwall is not used for third-party advertising or cross-app behavioral tracking.</li>
-        </ul>
 
-        <h2 id="focus-shield">4. Salah Focus Shield Privacy (Coming v1.1)</h2>
+        <h2 id="focus-shield">4. Salah Focus Shield &amp; Optional Camera Barcode Privacy</h2>
         <p>
-          When FajrClub v1.1 introduces optional app shielding during Fajr and Salah windows, it relies exclusively on Apple's <code>FamilyControls</code> and <code>ManagedSettings</code> frameworks. By design of Apple's Screen Time architecture, any apps or categories you choose to shield are represented strictly as device-local opaque tokens (<code>ApplicationToken</code>). FajrClub cannot inspect, read, log, or transmit the names of apps installed on your iPhone.
+          FajrClub's optional app shielding during Pre-Fajr and Salah windows relies exclusively on Apple's <code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code> frameworks. By design of Apple's Screen Time architecture, any apps or categories you choose to shield are represented strictly as device-local opaque tokens (<code>ApplicationToken</code>). FajrClub cannot inspect, read, log, or transmit the names of apps installed on your iPhone.
+        </p>
+        <p>
+          If you opt into the <strong>Barcode Wake Mission</strong>, camera access is processed strictly in real time on-device to detect the barcode string of your chosen bathroom item. FajrClub never saves, captures, or transmits any photos or video frames.
         </p>
 
         <h2 id="never-collect">5. What FajrClub Never Collects or Shares</h2>
@@ -190,7 +189,7 @@
 
         <h2 id="contact">9. Policy Updates &amp; Contact</h2>
         <p>
-          If we materially update this Privacy Policy—for example, when releasing new opt-in features such as v1.1 Salah Focus Shield—we will update the Effective Date at the top of this page and highlight the changes inside the app before they take effect. Our core commitment to zero ads and zero location uploads is permanent.
+          If we materially update this Privacy Policy, we will update the Effective Date at the top of this page and highlight the changes inside the app before they take effect. Our core commitment to zero ads and zero location uploads is permanent.
         </p>
         <p>
           Questions or privacy requests? Contact us at <a href="mailto:fayadhkader@gmail.com">fayadhkader@gmail.com</a>. You can also review our <a href="terms.html">Terms of Use (EULA)</a> and <a href="support.html">Support &amp; FAQ</a>.
