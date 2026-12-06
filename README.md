@@ -36,7 +36,7 @@ Most mainstream prayer apps suffer from two compounding trust and utility failur
 
 ## Native iOS 26 / 27 System Architecture
 
-FajrClub enforces a strict boundary between **100% On-Device Privacy Surfaces** (location math, alarms, local history, and v1.1 Screen Time shielding) and **Minimal Opt-In Cloud & Billing Surfaces** (private 6-character MSA clubs and anonymous StoreKit entitlements).
+FajrClub enforces a strict boundary between **100% On-Device Privacy Surfaces** (location math, alarms, local history, barcode scans, and Screen Time shielding) and **Minimal Opt-In Cloud & Billing Surfaces** (private 6-character MSA clubs and anonymous StoreKit 2 entitlements).
 
 ```mermaid
 flowchart TB
@@ -47,7 +47,7 @@ flowchart TB
         Adhan --> Alarm["AlarmKit Silent-Mode Fajr Engine"]
         Alarm --> Intent["Wake Mission App Intent + 30s Re-Ring Failsafe"]
         Adhan --> LiveAct["ActivityKit + WidgetKit (Dynamic Island Suhoor/Iftar)"]
-        FC["FamilyControls + ManagedSettings (v1.1 Salah Focus Shield)"]
+        FC["FamilyControls + ManagedSettings (Salah Focus Shield)"]
         UI --> Adhan
         UI --> Alarm
         UI --> LiveAct
@@ -70,9 +70,9 @@ flowchart TB
 
 - **True Silent-Mode Wake-Up (`AlarmKit`):** Uses Apple's iOS 26 `AlarmKit` API to break through Silent Mode and Sleep Focus natively without fragile background-audio workarounds. Respecting Apple's mandatory Lock Screen Stop button, FajrClub pairs a custom Lock Screen App Intent wake mission with an automated **30-second re-ring failsafe** if dismissed prematurely.
 - **Zero-Tracking Astronomical Math (`Adhan-Swift`):** Every prayer window (ISNA, MWL, Umm al-Qura, Egyptian, Karachi, Moonsighting Committee, plus Shafi'i/Hanafi Asr and high-latitude rules) and Qibla heading computes strictly in local device memory—even in Airplane Mode.
-- **Decoupled `FamilyControls` v1.1 Release Path:** Apple's `com.apple.developer.family-controls` Distribution entitlement is submitted across all extension bundle IDs on Day 1, while Salah Focus Shield ships cleanly in **v1.1** so entitlement review timelines never jeopardize the January 2027 pre-Ramadan launch window.
+- **Apple-Approved `FamilyControls` Salah Focus Shield:** Apple's `com.apple.developer.family-controls` Distribution entitlement is approved and embedded across all 4 Screen Time targets (`.monitor`, `.shield-config`, `.shield-action`) for Pre-Fajr Bedtime Wind-Down, Salah Focus Windows, and offline Accountability Partner 4-digit unlock codes.
 - **Lean `Supabase` Join Codes over `SwiftData` / `CKShare`:** Instead of fighting unsupported native `SwiftData` shared CloudKit zones, MSA campus challenges use lightweight 6-character join codes backed by Supabase Row-Level Security—storing zero GPS data and zero phonebook contacts.
-- **Transparent Monetization & Campus Distribution:** Core prayer utility is free forever; optional Pro tiers (`$3.99/wk` Ramadan Pass, `$29.99/yr` w/ 7-day trial, `$59.99` Lifetime) run through `StoreKit 2`, `RevenueCat`, and `Superwall`, supporting typed `affiliate_code` attribution so campus MSAs receive a **20% partner revenue share** toward Ramadan Iftar funds.
+- **Transparent Monetization & Campus Distribution:** Core prayer utility is free forever (including 1 shielded app); optional Pro tiers (`$3.99/wk` Ramadan Pass, `$29.99/yr` w/ 7-day trial, `$59.99` Lifetime) run through native `StoreKit 2` with privacy-safe SHA-256 `affiliate_code` attribution so campus MSAs receive a **20% net revenue share** toward Ramadan Iftar funds.
 - **Zero-Dependency Compliance Web Hub:** This public site is built in pure semantic HTML5 + modern CSS3 (`< 70 KB` total, zero `node_modules`, zero external analytics or third-party font beacons) for instant GitHub Pages deployment and frictionless App Store Review compliance (Guidelines 3.1.2(c) & 5.1.1).
 
 ---
